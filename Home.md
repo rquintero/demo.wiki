@@ -1,5 +1,22 @@
 Welcome to the demo wiki!
 
+1. docker build -t demo-boot .
+1. docker run -p 3333:8080 demo-boot
+1. docker tag <imageID> master1qr/demo-boot:jsurf
+1. docker login --username=master1qr
+> Error response from daemon: Get https://registry-1.docker.io/v2/: net/http: request canceled while waiting for connection (Client.Timeout exceeded while awaiting headers)
+
+There was an issue with raspbian DNS
+
+1. vi /etc/dhcpcd.conf 
+> static domain_name_servers=8.8.8.8 8.8.4.4
+1.  sudo service dhcpcd restart
+1.  more /etc/resolv.conf
+
+Push the image tag to Docker Hub
+1. docker push master1qr/demo-boot:jsurf
+
+
 Docker was full of resources not used.
   1. docker container ls -a
   1. docker container prune
