@@ -10,13 +10,14 @@ There was an issue with raspbian DNS
 
 1. vi /etc/dhcpcd.conf 
 > static domain_name_servers=8.8.8.8 8.8.4.4
+1. sudo vi /etc/resolvconf.conf
+
 1.  sudo service dhcpcd restart
 1.  more /etc/resolv.conf
 
 Push the image tag to Docker Hub
 1. sudo docker push master1qr/demo-boot
-
-
+> name_servers=8.8.8.8
 Docker was full of resources not used.
   1. docker container ls -a
   1. docker container prune
