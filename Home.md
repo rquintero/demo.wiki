@@ -14,7 +14,7 @@ There was an issue with raspbian DNS
 1.  more /etc/resolv.conf
 
 Push the image tag to Docker Hub
-1. docker push master1qr/demo-boot:jsurf
+1. sudo docker push master1qr/demo-boot
 
 
 Docker was full of resources not used.
