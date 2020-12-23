@@ -1,8 +1,8 @@
 Welcome to the demo wiki!
 
 Docker was full of resources not used.
-  docker container ls -a
-  docker container prune
-  docker image prune -a
+  1. docker container ls -a
+  1. docker container prune
+  1. docker image prune -a
 To remove a particular image:
-  docker rmi image demo-boot
+  * docker rmi image demo-boot
