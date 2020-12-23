@@ -11,7 +11,7 @@ There was an issue with raspbian DNS
 1. vi /etc/dhcpcd.conf 
 > static domain_name_servers=8.8.8.8 8.8.4.4
 1. sudo vi /etc/resolvconf.conf
-
+> name_servers=8.8.8.8
 1.  sudo service dhcpcd restart
 1.  more /etc/resolv.conf
 
