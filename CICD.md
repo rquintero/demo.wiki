@@ -9,3 +9,10 @@ Iteractive bash
 
 Create Jenkins user
 * echo 'jenkins.model.Jenkins.instance.securityRealm.createAccount("test", "test123")' | java -jar ./jenkins-cli.jar -s "http://localhost:8080" -auth manager:110d88b6e0701a59cccf9bcb42bca0586a -noKeyAuth groovy = –
+
+# JFROG ARTIFACTORY
+Delete invalid container
+* docker rm 562a399b2e3e
+
+Run new container
+* docker run --name artifactory -v $JFROG_HOME/artifactory/var/:/var/opt/jfrog/artifactory -d -p 8081:8081 -p 8082:8082 docker.bintray.io/jfrog/artifactory-pro:latest
