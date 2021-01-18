@@ -15,7 +15,7 @@ Iteractive bash
 Create Jenkins user
 * echo 'jenkins.model.Jenkins.instance.securityRealm.createAccount("test", "test123")' | java -jar ./jenkins-cli.jar -s "http://localhost:8080" -auth manager:110d88b6e0701a59cccf9bcb42bca0586a -noKeyAuth groovy = –
 
-# JFROG ARTIFACTORY
+# JFROG Artifactory
 Follow instructions at https://www.jfrog.com/confluence/display/JFROG/Installing+Artifactory
 
 
