@@ -36,6 +36,7 @@ To remove a particular image:
 On MAC
 * brew install azure/draft/draft
 * draft init
+* draft create
 
 ## Helm
 export HELM_VERSION=v2.9.1
