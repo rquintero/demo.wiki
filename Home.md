@@ -28,6 +28,16 @@ To remove a particular image:
   * docker rmi image demo-boot
 
 # Kubernetes
+
+## Remove node from cluster
+
+On Master node
+* kubectl drain --ignore-daemonsets pc1-slave
+* kubectl delete node pc1-slave
+
+On Slave node
+
+
 1. kubectl run demo-boot --image=master1qr/demo-boot:jsurf --replicas=2 -l conf=rufus,app=demo-boot 
 1. kubectl expose deployment demo-boot --port=8181 --target-port=8080  --type=NodePort
 
