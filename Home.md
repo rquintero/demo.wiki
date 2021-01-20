@@ -60,3 +60,10 @@ helm list
 kubectl proxy --port=8080 &
 
 ./helm init --stable-repo-url=https://charts.helm.sh/stable --tiller-image=jessestuart/tiller:v2.9.1
+
+sudo ./helm repo add arm-stable https://peterhuene.github.io/arm-charts/stable
+
+sudo ./helm install arm-stable/mariadb
+
+
+
