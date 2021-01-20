@@ -27,5 +27,28 @@ Docker was full of resources not used.
 To remove a particular image:
   * docker rmi image demo-boot
 
+# Kubernetes
 1. kubectl run demo-boot --image=master1qr/demo-boot:jsurf --replicas=2 -l conf=rufus,app=demo-boot 
 1. kubectl expose deployment demo-boot --port=8181 --target-port=8080  --type=NodePort
+## Installing Helm
+export HELM_VERSION=v2.9.1
+
+export HELM_INSTALL_DIR=~/bin
+
+mkdir bin
+
+wget https://kubernetes-helm.storage.googleapis.com/helm-$HELM_VERSION-linux-arm.tar.gz
+
+tar xvzf helm-$HELM_VERSION-linux-arm.tar.gz
+
+mv linux-arm/helm $HELM_INSTALL_DIR/helm
+
+rm -rf linux-arm
+
+helm list
+
+### Since November 13, 2020, the new location for the stable repository is https://charts.helm.sh/stable and the new location for the incubator repository is https://charts.helm.sh/incubator.
+
+./helm init --stable-repo-url=https://charts.helm.sh/stable --client-only --tiller-image=jessestuart/tiller:v2.9.1
+
+helm init --tiller-image=jessestuart/tiller:v2.9.1
