@@ -49,6 +49,6 @@ helm list
 
 ### Since November 13, 2020, the new location for the stable repository is https://charts.helm.sh/stable and the new location for the incubator repository is https://charts.helm.sh/incubator.
 
-./helm init --stable-repo-url=https://charts.helm.sh/stable --client-only --tiller-image=jessestuart/tiller:v2.9.1
+kubectl proxy --port=8080 &
 
-helm init --tiller-image=jessestuart/tiller:v2.9.1
+./helm init --stable-repo-url=https://charts.helm.sh/stable --tiller-image=jessestuart/tiller:v2.9.1
