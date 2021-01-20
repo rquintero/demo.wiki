@@ -1,1 +1,3 @@
-# Flashing SD Card
+# Flashing SD Card(Mac)
+
+Disk Utility
