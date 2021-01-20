@@ -30,7 +30,14 @@ To remove a particular image:
 # Kubernetes
 1. kubectl run demo-boot --image=master1qr/demo-boot:jsurf --replicas=2 -l conf=rufus,app=demo-boot 
 1. kubectl expose deployment demo-boot --port=8181 --target-port=8080  --type=NodePort
-## Installing Helm
+
+## Draft
+
+On MAC
+* brew install azure/draft/draft
+* draft init
+
+## Helm
 export HELM_VERSION=v2.9.1
 
 export HELM_INSTALL_DIR=~/bin
