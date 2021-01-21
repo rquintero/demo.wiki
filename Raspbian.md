@@ -22,18 +22,20 @@ Hostname
 
 https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 * sudo curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add - &&   echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee /etc/apt/sources.list.d/kubernetes.list &&   sudo apt-get update -q &&   sudo apt-get install -qy kubeadm
+## Installing Kubernetes (another way)
+* sudo apt-cache madison kubeadm
+* sudo apt-get install -y kubeadm=1.19.7-00 kubectl=1.19.7-00 kubelet=1.19.7-00
 ## Uninstalling k8s
 * sudo apt-get purge kubeadm kubectl kubelet kubernetes-cni kube*
 * sudo apt-get autoremove
 * sudo reboot
-## Installing Kubernetes (another way)
-* sudo apt-cache madison kubeadm
-* sudo apt-get install -y kubeadm=1.19.7-00 kubectl=1.19.7-00 kubelet=1.19.7-00
+## Configuring K8S
+
 * sudo kubeadm config images pull -v3
 * sudo kubeadm init --token-ttl=0
 
- ` mkdir -p $HOME/.kube`
+>  ` mkdir -p $HOME/.kube`
 
-  `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
+>   `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 
-  `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
+>   `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
