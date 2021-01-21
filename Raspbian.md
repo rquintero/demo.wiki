@@ -10,6 +10,10 @@
 Where SSH host keys live:
 * sudo vi known_hosts 
 
+On raspbian host
+
+Hostname
+* sudo raspi-config
 
 
 
