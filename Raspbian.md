@@ -12,6 +12,8 @@
 
 Hostname
 * sudo raspi-config
+## Installing Docker
+* curl -sSL https://get.docker.com | sh
 
 
 
