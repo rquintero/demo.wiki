@@ -31,6 +31,7 @@ https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 * sudo apt-get install -y kubeadm=1.19.7-00 kubectl=1.19.7-00 kubelet=1.19.7-00
 * sudo kubeadm config images pull -v3
 * sudo kubeadm init --token-ttl=0
+
 ` mkdir -p $HOME/.kube
   sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
   sudo chown $(id -u):$(id -g) $HOME/.kube/config
