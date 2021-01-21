@@ -32,13 +32,8 @@ https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 * sudo kubeadm config images pull -v3
 * sudo kubeadm init --token-ttl=0
 
-` mkdir -p $HOME/.kube
-  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
-  sudo chown $(id -u):$(id -g) $HOME/.kube/config
+ ` mkdir -p $HOME/.kube`
 
-`
+  `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 
-
-
-
-
+  `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
