@@ -37,6 +37,7 @@ On Master node
 
 On Slave node
 
+kubadm reset
 
 1. kubectl run demo-boot --image=master1qr/demo-boot:jsurf --replicas=2 -l conf=rufus,app=demo-boot 
 1. kubectl expose deployment demo-boot --port=8181 --target-port=8080  --type=NodePort
