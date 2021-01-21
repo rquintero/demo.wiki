@@ -26,6 +26,8 @@ https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 * sudo apt-get purge kubeadm kubectl kubelet kubernetes-cni kube*
 * sudo apt-get autoremove
 * sudo reboot
+## Installing Kubernetes (another way)
+* sudo apt-cache madison kubeadm
 
 
 
