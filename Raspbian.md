@@ -41,3 +41,6 @@ https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 >   `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
 ## K8S Dashboard
+
+https://github.com/kubernetes/dashboard/releases
+* kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.0.5/aio/deploy/recommended.yaml
