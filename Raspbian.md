@@ -48,3 +48,5 @@ https://github.com/kubernetes/dashboard/releases
 * ssh -L 8001:127.0.0.1:8001 pi@rpi-0.local
 * kubectl get pods --namespace=kubernetes-dashboard
 * http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/login
+* kubectl -n kubernetes-dashboard get secret
+* kubectl -n=kubernetes-dashboard describe secrets default-token-w4qr7
