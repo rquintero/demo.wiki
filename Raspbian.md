@@ -50,3 +50,23 @@ https://github.com/kubernetes/dashboard/releases
 * http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/#/login
 * kubectl -n kubernetes-dashboard get secret
 * kubectl -n=kubernetes-dashboard describe secrets default-token-w4qr7
+
+### K8s Dashboard Cluster-Admin
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: k8s-dashboard-admin
+  namespace: kubernetes-dashboard
+---
+apiVersion: rbac.authorization.k8s.io/v1beta1
+kind: ClusterRoleBinding
+metadata:
+  name: dashboard-admin
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+- kind: ServiceAccount
+  name: k8s-dashboard-admin
+  namespace: kubernetes-dashboard
