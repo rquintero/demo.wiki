@@ -39,3 +39,5 @@ https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 >   `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 
 >   `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
+
+## K8S Dashboard
