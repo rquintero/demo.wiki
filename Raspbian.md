@@ -53,6 +53,8 @@ https://github.com/kubernetes/dashboard/releases
 
 ### K8s Dashboard Cluster-Admin
 
+It's required a service account and the _cluster-admin_ cluster role.
+
     apiVersion: v1
 
     kind: ServiceAccount
