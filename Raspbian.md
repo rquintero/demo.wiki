@@ -44,3 +44,5 @@ https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 
 https://github.com/kubernetes/dashboard/releases
 * kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/v2.0.5/aio/deploy/recommended.yaml
+* kubectl proxy
+* ssh -L 8001:127.0.0.1:8001 pi@pc0-master.local
