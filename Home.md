@@ -50,31 +50,33 @@ On MAC
 * draft create
 
 ## Helm
-export HELM_VERSION=v2.9.1
 
-export HELM_INSTALL_DIR=~/bin
+<strike>export HELM_VERSION=v2.9.1
 
-mkdir bin
+<strike>export HELM_INSTALL_DIR=~/bin
 
-wget https://kubernetes-helm.storage.googleapis.com/helm-$HELM_VERSION-linux-arm.tar.gz
+<strike>mkdir bin
 
-tar xvzf helm-$HELM_VERSION-linux-arm.tar.gz
+<strike>wget https://kubernetes-helm.storage.googleapis.com/helm-$HELM_VERSION-linux-arm.tar.gz
 
-mv linux-arm/helm $HELM_INSTALL_DIR/helm
+<strike>tar xvzf helm-$HELM_VERSION-linux-arm.tar.gz
 
-rm -rf linux-arm
+<strike>mv linux-arm/helm $HELM_INSTALL_DIR/helm
 
-helm list
+<strike>rm -rf linux-arm
 
-### Since November 13, 2020, the new location for the stable repository is https://charts.helm.sh/stable and the new location for the incubator repository is https://charts.helm.sh/incubator.
+<strike>helm list
 
-kubectl proxy --port=8080 &
+<strike>### Since November 13, 2020, the new location for the stable repository is https://charts.helm.sh/stable and the new location for the incubator repository is https://charts.helm.sh/incubator.
 
-./helm init --stable-repo-url=https://charts.helm.sh/stable --tiller-image=jessestuart/tiller:v2.9.1
+<strike>kubectl proxy --port=8080 &
 
-sudo ./helm repo add arm-stable https://peterhuene.github.io/arm-charts/stable
+<strike>./helm init --stable-repo-url=https://charts.helm.sh/stable --tiller-image=jessestuart/tiller:v2.9.1
 
-sudo ./helm install arm-stable/mariadb
+<strike>sudo ./helm repo add arm-stable https://peterhuene.github.io/arm-charts/stable
+
+<strike>sudo ./helm install arm-stable/mariadb
+
 
 
 
