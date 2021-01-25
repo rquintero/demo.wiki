@@ -77,6 +77,12 @@ On MAC
 
 <strike>sudo ./helm install arm-stable/mariadb
 
+sudo apt update
+
+sudo reboot
+
+sudo snap install helm --classic
+
 
 
 
