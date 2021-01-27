@@ -51,6 +51,8 @@ On MAC
 
 ## Helm
 
+https://snapcraft.io/install/helm/raspbian
+
 <strike>export HELM_VERSION=v2.9.1
 
 <strike>export HELM_INSTALL_DIR=~/bin
@@ -78,6 +80,8 @@ On MAC
 <strike>sudo ./helm install arm-stable/mariadb
 
 sudo apt update
+
+sudo apt install snapd
 
 sudo reboot
 
