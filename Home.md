@@ -79,13 +79,13 @@ https://snapcraft.io/install/helm/raspbian
 
 <strike>sudo ./helm install arm-stable/mariadb
 
-sudo apt update
+`sudo apt update`
 
-sudo apt install snapd
+`sudo apt install snapd`
 
-sudo reboot
+`sudo reboot`
 
-sudo snap install helm --classic
+`sudo snap install helm --classic`
 
 ## Ingress
 `helm install stable/traefik --name my-traefik-release --set dashboard.enabled=true,serviceType=NodePort,dashboard.domain=dashboard.traefik,rbac.enabled=true,externalIP=192.168.0.17,imageTag=1.7.12 --namespace kube-system`
