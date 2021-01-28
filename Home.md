@@ -101,6 +101,10 @@ helm install traefik traefik/traefik
 
 kubectl port-forward $(kubectl get pods --selector "app.kubernetes.io/name=traefik" --output=name) 9000:9000
 
+`kubectl patch service traefik \`
+`-n default \`
+`-p '{"spec": {"type": "LoadBalancer", "externalIPs":["192.168.0.17"]}}'`
+
 curl  http://127.0.0.1:9000/dashboard/
 
 
