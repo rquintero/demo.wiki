@@ -4,7 +4,9 @@ git init
 
 git add ngnix-rpi
 
-git remote add origin https://github.com/rquintero/helm.git 
+git remote add origin https://github.com/rquintero/helm.git
+
+git remote -v
 
 git commit -m "first version"
 
