@@ -1,3 +1,15 @@
+# Git
+
+git init
+
+git add ngnix-rpi
+
+git remote add origin https://github.com/rquintero/helm.git 
+
+git commit -m "first version"
+
+git push --set-upstream origin master
+
 # VS Code
 
 https://code.visualstudio.com/docs/java/java-tutorial
