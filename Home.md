@@ -113,6 +113,8 @@ helm install nginx ngnix-rpi/
 
 helm uninstall nginx
 
+http://192.168.0.17/ > > Welcome to nginx!
+
 
 
 
