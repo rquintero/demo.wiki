@@ -107,6 +107,13 @@ kubectl port-forward $(kubectl get pods --selector "app.kubernetes.io/name=traef
 
 curl  http://127.0.0.1:9000/dashboard/
 
+/home/javarock2/work/helm/ngnix-rpi/charts
+
+helm install nginx ngnix-rpi/
+
+helm uninstall nginx
+
+
 
 
 
