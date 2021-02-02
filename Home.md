@@ -111,11 +111,9 @@ curl  http://127.0.0.1:9000/dashboard/
 
 helm install nginx ngnix-rpi/
 
-helm uninstall nginx
-
 http://192.168.0.17/ > > Welcome to nginx!
 
-
+helm uninstall nginx
 
 
 
