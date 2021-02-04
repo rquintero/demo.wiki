@@ -97,9 +97,12 @@ _**Install Traefik Ingress Controler before going forward**_
 
 * kubectl exec nginx-944578d54-ght5g -- nginx -v
 
-* helm upgrade --set replicaCount=5 image.tag="arm32v7/nginx:stable"
+* helm upgrade --set replicaCount=5,image.tag="arm32v7/nginx:stable" nginx ngnix-rpi/ --debug
+
+* helm rollback nginx 1
 
 * helm uninstall nginx
+
 
 ## Ingress
 
