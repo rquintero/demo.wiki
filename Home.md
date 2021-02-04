@@ -89,35 +89,35 @@ https://snapcraft.io/install/helm/raspbian
 
 ## Ingress
 
-helm repo add traefik https://containous.github.io/traefik-helm-chart
+* helm repo add traefik https://containous.github.io/traefik-helm-chart
 
-helm repo update
+* helm repo update
 
-helm search repo traefik
+* helm search repo traefik
 
 <strike>helm install my-traefik-release stable/traefik --set dashboard.enabled=true,serviceType=NodePort,dashboard.domain=dashboard.traefik,rbac.enabled=true,externalIP=192.168.0.17,imageTag=1.7.12 --namespace kube-system --debug
 
-helm install traefik traefik/traefik
+* helm install traefik traefik/traefik
 
-kubectl port-forward $(kubectl get pods --selector "app.kubernetes.io/name=traefik" --output=name) 9000:9000
+* kubectl port-forward $(kubectl get pods --selector "app.kubernetes.io/name=traefik" --output=name) 9000:9000
 
-curl  http://127.0.0.1:9000/dashboard/
+* curl  http://127.0.0.1:9000/dashboard/
 
-`kubectl patch service traefik \`
+* `kubectl patch service traefik \`
 `-n default \`
 `-p '{"spec": {"type": "LoadBalancer", "externalIPs":["192.168.0.17"]}}'`
 
-cd /home/javarock2/work/helm/ngnix-rpi/charts
+* cd /home/javarock2/work/helm/ngnix-rpi/charts
 
-helm install nginx ngnix-rpi/
+* helm install nginx ngnix-rpi/
 
-http://192.168.0.17/ > > Welcome to nginx!
+* http://192.168.0.17/ > > Welcome to nginx!
 
-kubectl exec nginx-944578d54-ght5g -- nginx -v
+* kubectl exec nginx-944578d54-ght5g -- nginx -v
 
 
 
-helm uninstall nginx
+* helm uninstall nginx
 
 
 
