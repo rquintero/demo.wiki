@@ -90,3 +90,5 @@ It's required a service account to bind the _cluster-admin_ cluster role.
       name: k8s-dashboard-admin
 
       namespace: kubernetes-dashboard
+
+kubectl apply -f k8s-dashboard-admin.yml 
