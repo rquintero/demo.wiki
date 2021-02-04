@@ -87,6 +87,20 @@ https://snapcraft.io/install/helm/raspbian
 
 `sudo snap install helm --classic`
 
+_**Install Traefik Ingress Controler before going forward**_
+
+* cd /home/javarock2/work/helm/ngnix-rpi/charts
+
+* helm install nginx ngnix-rpi/
+
+* http://192.168.0.17/ > > Welcome to nginx!
+
+* kubectl exec nginx-944578d54-ght5g -- nginx -v
+
+
+
+* helm uninstall nginx
+
 ## Ingress
 
 * helm repo add traefik https://containous.github.io/traefik-helm-chart
@@ -106,20 +120,3 @@ https://snapcraft.io/install/helm/raspbian
 * `kubectl patch service traefik \`
 `-n default \`
 `-p '{"spec": {"type": "LoadBalancer", "externalIPs":["192.168.0.17"]}}'`
-
-* cd /home/javarock2/work/helm/ngnix-rpi/charts
-
-* helm install nginx ngnix-rpi/
-
-* http://192.168.0.17/ > > Welcome to nginx!
-
-* kubectl exec nginx-944578d54-ght5g -- nginx -v
-
-
-
-* helm uninstall nginx
-
-
-
-
-
