@@ -18,6 +18,8 @@ git config --global --edit
 
 git commit --amend --reset-author
 
+git config credential.username "rquintero" GitHub
+
 # VS Code
 
 https://code.visualstudio.com/docs/java/java-tutorial
