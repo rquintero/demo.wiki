@@ -101,19 +101,25 @@ helm install traefik traefik/traefik
 
 kubectl port-forward $(kubectl get pods --selector "app.kubernetes.io/name=traefik" --output=name) 9000:9000
 
+curl  http://127.0.0.1:9000/dashboard/
+
 `kubectl patch service traefik \`
 `-n default \`
 `-p '{"spec": {"type": "LoadBalancer", "externalIPs":["192.168.0.17"]}}'`
 
-curl  http://127.0.0.1:9000/dashboard/
-
-/home/javarock2/work/helm/ngnix-rpi/charts
+cd /home/javarock2/work/helm/ngnix-rpi/charts
 
 helm install nginx ngnix-rpi/
 
 http://192.168.0.17/ > > Welcome to nginx!
 
+kubectl exec nginx-944578d54-ght5g -- nginx -v
+
+
+
 helm uninstall nginx
+
+
 
 
 
