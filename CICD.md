@@ -40,6 +40,16 @@ Create Jenkins user
 # JFROG Artifactory
 Follow instructions at https://www.jfrog.com/confluence/display/JFROG/Installing+Artifactory
 
+mkdir -p $JFROG_HOME/artifactory/var/etc/
+
+cd $JFROG_HOME/artifactory/var/etc/
+
+touch ./system.yaml
+
+chown -R $UID:$GID $JFROG_HOME/artifactory/var
+
+chmod -R 777 $JFROG_HOME/artifactory/var
+
 
 Delete invalid container
 * docker rm 562a399b2e3e
