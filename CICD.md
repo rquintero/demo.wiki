@@ -10,7 +10,7 @@ git remote -v
 
 git commit -m "first version"
 
-git push --set-upstream origin master
+git push --set-upstream (-u) origin master
 
 Setting name and email
 
