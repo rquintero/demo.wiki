@@ -20,7 +20,7 @@ git commit --amend --reset-author
 
 git config credential.username "rquintero" GitHub
 
---To restore user credentials
+--It had another credential.username on .git/config
 
 git config credential.helper store
 
