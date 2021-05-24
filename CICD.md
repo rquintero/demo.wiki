@@ -20,6 +20,9 @@ git commit --amend --reset-author
 
 git config credential.username "rquintero" GitHub
 
+--To restore user credentials
+git config credential.helper store
+
 # VS Code
 
 https://code.visualstudio.com/docs/java/java-tutorial
