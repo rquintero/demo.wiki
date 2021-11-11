@@ -7,6 +7,8 @@
 
 (Raspbian images at https://downloads.raspberrypi.org/raspbian/images/)
 * sudo dd if=2020-02-13-raspbian-buster.img of=/dev/disk2 bs=2**m**
+
+(Enable ssh on new Raspbian)
 * touch ssh /SD-Card
 * sudo vi ~/.ssh/known_hosts (Where SSH host keys live)
 
