@@ -12,7 +12,13 @@ git commit -m "first version"
 
 git push --set-upstream (-u) origin master
 
+(Checking gone remote branches gone)
+
+git branch -vv
+
 git remote prune origin
+
+git branch -D <branch_name)
 
 Setting name and email
 
