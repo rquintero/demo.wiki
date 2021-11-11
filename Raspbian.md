@@ -4,6 +4,8 @@
 * sudo newfs_msdos -F 16 /dev/disk2s1
 * diskutil list
 * diskutil unmountdisk /dev/disk2
+
+(Raspbian images at https://downloads.raspberrypi.org/raspbian/images/)
 * sudo dd if=2020-02-13-raspbian-buster.img of=/dev/disk2 bs=2**m**
 * touch ssh /SD-Card
 * sudo vi ~/.ssh/known_hosts (Where SSH host keys live)
