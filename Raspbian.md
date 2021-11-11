@@ -27,6 +27,9 @@ Hostname
 https://github.com/alexellis/k8s-on-raspbian/blob/master/GUIDE.md
 * sudo curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add - &&   echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee /etc/apt/sources.list.d/kubernetes.list &&   sudo apt-get update -q &&   sudo apt-get install -qy kubeadm
 ## Installing Kubernetes (another way)
+
+(Kubernetes releases https://github.com/kubernetes/kubernetes/releases)
+
 * sudo apt-cache madison kubeadm
 * sudo apt-get install -y kubeadm=1.19.7-00 kubectl=1.19.7-00 kubelet=1.19.7-00
 ## Uninstalling k8s
