@@ -12,7 +12,7 @@ git commit -m "first version"
 
 git push --set-upstream (-u) origin master
 
-(Checking gone remote branches gone)
+(Checking gone remote branches)
 
 git branch -vv
 
