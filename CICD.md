@@ -12,6 +12,8 @@ git commit -m "first version"
 
 git push --set-upstream (-u) origin master
 
+git remote prune origin
+
 Setting name and email
 
 git config --global --edit
