@@ -12,6 +12,11 @@ git commit -m "first version"
 
 git push --set-upstream (-u) origin master
 
+git branch --unset-upstream
+
+git branch --set-upstream-to=origin/feature/ebabne-906 feature/ebabne-905-I
+
+
 (Checking gone remote branches)
 
 git branch -vv
